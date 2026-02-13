@@ -1,16 +1,31 @@
-## Hi there 👋
+# Salut moi c'est Tyx
+**Développeur FiveM | Spécialiste Lua & Node.js**
 
-<!--
-**Bartttt-bot/Bartttt-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👤 Profil Développeur
+* **Expertise :** Création de frameworks personnalisés, optimisation de ressources et systèmes complexes.
+* **Performance :** Focus sur le bas MS (0.0ms idle) et réduction de la charge serveur/client.
+* **Méthodologie :** Code propre, sécurisé contre les injections et facilement maintenable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Stack FiveM
+* **Languages :** Lua (Scripting avancé), Node.js, JavaScript.
+* **Database :** MySQL, oxmysql.
+* **Outils :** Git, FXServer, VS Code.
+
+---
+
+### 🚀 Compétences Clefs
+* **Frameworks :** Maîtrise complète de ESX / QB-Core ou création de Framework Custom.
+* **Systèmes :** Inventaires complexes, scripts illégaux, mapping dynamique et synchronisation.
+* **Group :** Gestion technique de group de développement et lead sur des projets communautaires.
+* **Optimisation :** Refonte de scripts obsolètes et amélioration des performances globales.
+
+---
+
+### 📩 Contact & Collaboration
+* **Discord :** https://discord.gg/UT8zF73dTa
+* **GitHub :** [github.com/Tyx](https://github.com/bartttt-bot)
+* **GunLol :** https://guns.lol/tyx.re
